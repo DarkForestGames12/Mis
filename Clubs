@@ -1,0 +1,1286 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="SKYPE_TOOLBAR" content="SKYPE_TOOLBAR_PARSER_COMPATIBLE">
+    <meta name="viewport" content="width=device-width">
+    <link rel="profile" href="http://gmpg.org/xfn/11">
+    <link rel="pingback" href="https://www.merrylandinternational.net/newsite/xmlrpc.php">
+    <!--[if lt IE 9]>
+<script type="text/javascript" src="https://www.merrylandinternational.net/newsite/wp-content/themes/skt-magazine-pro/js/html5.js"></script>
+<link rel="stylesheet" href="https://www.merrylandinternational.net/newsite/wp-content/themes/skt-magazine-pro/css/ie.css" type="text/css" media="all" />
+<![endif]-->
+    <title>Clubs &#8211; Merryland International School</title>
+    <meta name='robots' content='max-image-preview:large' />
+    <link rel='dns-prefetch' href='//fonts.googleapis.com' />
+    <link rel="alternate" type="application/rss+xml" title="Merryland International School &raquo; Feed" href="https://www.merrylandinternational.net/newsite/feed/" />
+    <script type="text/javascript">
+        window._wpemojiSettings = {
+            "baseUrl": "https:\/\/s.w.org\/images\/core\/emoji\/14.0.0\/72x72\/",
+            "ext": ".png",
+            "svgUrl": "https:\/\/s.w.org\/images\/core\/emoji\/14.0.0\/svg\/",
+            "svgExt": ".svg",
+            "source": {
+                "concatemoji": "https:\/\/www.merrylandinternational.net\/newsite\/wp-includes\/js\/wp-emoji-release.min.js?ver=6.2.7"
+            }
+        };
+        /*! This file is auto-generated */
+        ! function(e, a, t) {
+            var n, r, o, i = a.createElement("canvas"),
+                p = i.getContext && i.getContext("2d");
+
+            function s(e, t) {
+                p.clearRect(0, 0, i.width, i.height), p.fillText(e, 0, 0);
+                e = i.toDataURL();
+                return p.clearRect(0, 0, i.width, i.height), p.fillText(t, 0, 0), e === i.toDataURL()
+            }
+
+            function c(e) {
+                var t = a.createElement("script");
+                t.src = e, t.defer = t.type = "text/javascript", a.getElementsByTagName("head")[0].appendChild(t)
+            }
+            for (o = Array("flag", "emoji"), t.supports = {
+                    everything: !0,
+                    everythingExceptFlag: !0
+                }, r = 0; r < o.length; r++) t.supports[o[r]] = function(e) {
+                if (p && p.fillText) switch (p.textBaseline = "top", p.font = "600 32px Arial", e) {
+                    case "flag":
+                        return s("\ud83c\udff3\ufe0f\u200d\u26a7\ufe0f", "\ud83c\udff3\ufe0f\u200b\u26a7\ufe0f") ? !1 : !s("\ud83c\uddfa\ud83c\uddf3", "\ud83c\uddfa\u200b\ud83c\uddf3") && !s("\ud83c\udff4\udb40\udc67\udb40\udc62\udb40\udc65\udb40\udc6e\udb40\udc67\udb40\udc7f", "\ud83c\udff4\u200b\udb40\udc67\u200b\udb40\udc62\u200b\udb40\udc65\u200b\udb40\udc6e\u200b\udb40\udc67\u200b\udb40\udc7f");
+                    case "emoji":
+                        return !s("\ud83e\udef1\ud83c\udffb\u200d\ud83e\udef2\ud83c\udfff", "\ud83e\udef1\ud83c\udffb\u200b\ud83e\udef2\ud83c\udfff")
+                }
+                return !1
+            }(o[r]), t.supports.everything = t.supports.everything && t.supports[o[r]], "flag" !== o[r] && (t.supports.everythingExceptFlag = t.supports.everythingExceptFlag && t.supports[o[r]]);
+            t.supports.everythingExceptFlag = t.supports.everythingExceptFlag && !t.supports.flag, t.DOMReady = !1, t.readyCallback = function() {
+                t.DOMReady = !0
+            }, t.supports.everything || (n = function() {
+                t.readyCallback()
+            }, a.addEventListener ? (a.addEventListener("DOMContentLoaded", n, !1), e.addEventListener("load", n, !1)) : (e.attachEvent("onload", n), a.attachEvent("onreadystatechange", function() {
+                "complete" === a.readyState && t.readyCallback()
+            })), (e = t.source || {}).concatemoji ? c(e.concatemoji) : e.wpemoji && e.twemoji && (c(e.twemoji), c(e.wpemoji)))
+        }(window, document, window._wpemojiSettings);
+    </script>
+    <style type="text/css">
+        img.wp-smiley,
+        img.emoji {
+            display: inline !important;
+            border: none !important;
+            box-shadow: none !important;
+            height: 1em !important;
+            width: 1em !important;
+            margin: 0 0.07em !important;
+            vertical-align: -0.1em !important;
+            background: none !important;
+            padding: 0 !important;
+        }
+    </style>
+    <link rel='stylesheet' id='wp-block-library-css' href='https://www.merrylandinternational.net/newsite/wp-includes/css/dist/block-library/style.min.css?ver=6.2.7' type='text/css' media='all' />
+    <link rel='stylesheet' id='classic-theme-styles-css' href='https://www.merrylandinternational.net/newsite/wp-includes/css/classic-themes.min.css?ver=6.2.7' type='text/css' media='all' />
+    <style id='global-styles-inline-css' type='text/css'>
+        body {
+            --wp--preset--color--black: #000000;
+            --wp--preset--color--cyan-bluish-gray: #abb8c3;
+            --wp--preset--color--white: #ffffff;
+            --wp--preset--color--pale-pink: #f78da7;
+            --wp--preset--color--vivid-red: #cf2e2e;
+            --wp--preset--color--luminous-vivid-orange: #ff6900;
+            --wp--preset--color--luminous-vivid-amber: #fcb900;
+            --wp--preset--color--light-green-cyan: #7bdcb5;
+            --wp--preset--color--vivid-green-cyan: #00d084;
+            --wp--preset--color--pale-cyan-blue: #8ed1fc;
+            --wp--preset--color--vivid-cyan-blue: #0693e3;
+            --wp--preset--color--vivid-purple: #9b51e0;
+            --wp--preset--gradient--vivid-cyan-blue-to-vivid-purple: linear-gradient(135deg, rgba(6, 147, 227, 1) 0%, rgb(155, 81, 224) 100%);
+            --wp--preset--gradient--light-green-cyan-to-vivid-green-cyan: linear-gradient(135deg, rgb(122, 220, 180) 0%, rgb(0, 208, 130) 100%);
+            --wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange: linear-gradient(135deg, rgba(252, 185, 0, 1) 0%, rgba(255, 105, 0, 1) 100%);
+            --wp--preset--gradient--luminous-vivid-orange-to-vivid-red: linear-gradient(135deg, rgba(255, 105, 0, 1) 0%, rgb(207, 46, 46) 100%);
+            --wp--preset--gradient--very-light-gray-to-cyan-bluish-gray: linear-gradient(135deg, rgb(238, 238, 238) 0%, rgb(169, 184, 195) 100%);
+            --wp--preset--gradient--cool-to-warm-spectrum: linear-gradient(135deg, rgb(74, 234, 220) 0%, rgb(151, 120, 209) 20%, rgb(207, 42, 186) 40%, rgb(238, 44, 130) 60%, rgb(251, 105, 98) 80%, rgb(254, 248, 76) 100%);
+            --wp--preset--gradient--blush-light-purple: linear-gradient(135deg, rgb(255, 206, 236) 0%, rgb(152, 150, 240) 100%);
+            --wp--preset--gradient--blush-bordeaux: linear-gradient(135deg, rgb(254, 205, 165) 0%, rgb(254, 45, 45) 50%, rgb(107, 0, 62) 100%);
+            --wp--preset--gradient--luminous-dusk: linear-gradient(135deg, rgb(255, 203, 112) 0%, rgb(199, 81, 192) 50%, rgb(65, 88, 208) 100%);
+            --wp--preset--gradient--pale-ocean: linear-gradient(135deg, rgb(255, 245, 203) 0%, rgb(182, 227, 212) 50%, rgb(51, 167, 181) 100%);
+            --wp--preset--gradient--electric-grass: linear-gradient(135deg, rgb(202, 248, 128) 0%, rgb(113, 206, 126) 100%);
+            --wp--preset--gradient--midnight: linear-gradient(135deg, rgb(2, 3, 129) 0%, rgb(40, 116, 252) 100%);
+            --wp--preset--duotone--dark-grayscale: url('#wp-duotone-dark-grayscale');
+            --wp--preset--duotone--grayscale: url('#wp-duotone-grayscale');
+            --wp--preset--duotone--purple-yellow: url('#wp-duotone-purple-yellow');
+            --wp--preset--duotone--blue-red: url('#wp-duotone-blue-red');
+            --wp--preset--duotone--midnight: url('#wp-duotone-midnight');
+            --wp--preset--duotone--magenta-yellow: url('#wp-duotone-magenta-yellow');
+            --wp--preset--duotone--purple-green: url('#wp-duotone-purple-green');
+            --wp--preset--duotone--blue-orange: url('#wp-duotone-blue-orange');
+            --wp--preset--font-size--small: 13px;
+            --wp--preset--font-size--medium: 20px;
+            --wp--preset--font-size--large: 36px;
+            --wp--preset--font-size--x-large: 42px;
+            --wp--preset--spacing--20: 0.44rem;
+            --wp--preset--spacing--30: 0.67rem;
+            --wp--preset--spacing--40: 1rem;
+            --wp--preset--spacing--50: 1.5rem;
+            --wp--preset--spacing--60: 2.25rem;
+            --wp--preset--spacing--70: 3.38rem;
+            --wp--preset--spacing--80: 5.06rem;
+            --wp--preset--shadow--natural: 6px 6px 9px rgba(0, 0, 0, 0.2);
+            --wp--preset--shadow--deep: 12px 12px 50px rgba(0, 0, 0, 0.4);
+            --wp--preset--shadow--sharp: 6px 6px 0px rgba(0, 0, 0, 0.2);
+            --wp--preset--shadow--outlined: 6px 6px 0px -3px rgba(255, 255, 255, 1), 6px 6px rgba(0, 0, 0, 1);
+            --wp--preset--shadow--crisp: 6px 6px 0px rgba(0, 0, 0, 1);
+        }
+
+        :where(.is-layout-flex) {
+            gap: 0.5em;
+        }
+
+        body .is-layout-flow>.alignleft {
+            float: left;
+            margin-inline-start: 0;
+            margin-inline-end: 2em;
+        }
+
+        body .is-layout-flow>.alignright {
+            float: right;
+            margin-inline-start: 2em;
+            margin-inline-end: 0;
+        }
+
+        body .is-layout-flow>.aligncenter {
+            margin-left: auto !important;
+            margin-right: auto !important;
+        }
+
+        body .is-layout-constrained>.alignleft {
+            float: left;
+            margin-inline-start: 0;
+            margin-inline-end: 2em;
+        }
+
+        body .is-layout-constrained>.alignright {
+            float: right;
+            margin-inline-start: 2em;
+            margin-inline-end: 0;
+        }
+
+        body .is-layout-constrained>.aligncenter {
+            margin-left: auto !important;
+            margin-right: auto !important;
+        }
+
+        body .is-layout-constrained> :where(:not(.alignleft):not(.alignright):not(.alignfull)) {
+            max-width: var(--wp--style--global--content-size);
+            margin-left: auto !important;
+            margin-right: auto !important;
+        }
+
+        body .is-layout-constrained>.alignwide {
+            max-width: var(--wp--style--global--wide-size);
+        }
+
+        body .is-layout-flex {
+            display: flex;
+        }
+
+        body .is-layout-flex {
+            flex-wrap: wrap;
+            align-items: center;
+        }
+
+        body .is-layout-flex>* {
+            margin: 0;
+        }
+
+        :where(.wp-block-columns.is-layout-flex) {
+            gap: 2em;
+        }
+
+        .has-black-color {
+            color: var(--wp--preset--color--black) !important;
+        }
+
+        .has-cyan-bluish-gray-color {
+            color: var(--wp--preset--color--cyan-bluish-gray) !important;
+        }
+
+        .has-white-color {
+            color: var(--wp--preset--color--white) !important;
+        }
+
+        .has-pale-pink-color {
+            color: var(--wp--preset--color--pale-pink) !important;
+        }
+
+        .has-vivid-red-color {
+            color: var(--wp--preset--color--vivid-red) !important;
+        }
+
+        .has-luminous-vivid-orange-color {
+            color: var(--wp--preset--color--luminous-vivid-orange) !important;
+        }
+
+        .has-luminous-vivid-amber-color {
+            color: var(--wp--preset--color--luminous-vivid-amber) !important;
+        }
+
+        .has-light-green-cyan-color {
+            color: var(--wp--preset--color--light-green-cyan) !important;
+        }
+
+        .has-vivid-green-cyan-color {
+            color: var(--wp--preset--color--vivid-green-cyan) !important;
+        }
+
+        .has-pale-cyan-blue-color {
+            color: var(--wp--preset--color--pale-cyan-blue) !important;
+        }
+
+        .has-vivid-cyan-blue-color {
+            color: var(--wp--preset--color--vivid-cyan-blue) !important;
+        }
+
+        .has-vivid-purple-color {
+            color: var(--wp--preset--color--vivid-purple) !important;
+        }
+
+        .has-black-background-color {
+            background-color: var(--wp--preset--color--black) !important;
+        }
+
+        .has-cyan-bluish-gray-background-color {
+            background-color: var(--wp--preset--color--cyan-bluish-gray) !important;
+        }
+
+        .has-white-background-color {
+            background-color: var(--wp--preset--color--white) !important;
+        }
+
+        .has-pale-pink-background-color {
+            background-color: var(--wp--preset--color--pale-pink) !important;
+        }
+
+        .has-vivid-red-background-color {
+            background-color: var(--wp--preset--color--vivid-red) !important;
+        }
+
+        .has-luminous-vivid-orange-background-color {
+            background-color: var(--wp--preset--color--luminous-vivid-orange) !important;
+        }
+
+        .has-luminous-vivid-amber-background-color {
+            background-color: var(--wp--preset--color--luminous-vivid-amber) !important;
+        }
+
+        .has-light-green-cyan-background-color {
+            background-color: var(--wp--preset--color--light-green-cyan) !important;
+        }
+
+        .has-vivid-green-cyan-background-color {
+            background-color: var(--wp--preset--color--vivid-green-cyan) !important;
+        }
+
+        .has-pale-cyan-blue-background-color {
+            background-color: var(--wp--preset--color--pale-cyan-blue) !important;
+        }
+
+        .has-vivid-cyan-blue-background-color {
+            background-color: var(--wp--preset--color--vivid-cyan-blue) !important;
+        }
+
+        .has-vivid-purple-background-color {
+            background-color: var(--wp--preset--color--vivid-purple) !important;
+        }
+
+        .has-black-border-color {
+            border-color: var(--wp--preset--color--black) !important;
+        }
+
+        .has-cyan-bluish-gray-border-color {
+            border-color: var(--wp--preset--color--cyan-bluish-gray) !important;
+        }
+
+        .has-white-border-color {
+            border-color: var(--wp--preset--color--white) !important;
+        }
+
+        .has-pale-pink-border-color {
+            border-color: var(--wp--preset--color--pale-pink) !important;
+        }
+
+        .has-vivid-red-border-color {
+            border-color: var(--wp--preset--color--vivid-red) !important;
+        }
+
+        .has-luminous-vivid-orange-border-color {
+            border-color: var(--wp--preset--color--luminous-vivid-orange) !important;
+        }
+
+        .has-luminous-vivid-amber-border-color {
+            border-color: var(--wp--preset--color--luminous-vivid-amber) !important;
+        }
+
+        .has-light-green-cyan-border-color {
+            border-color: var(--wp--preset--color--light-green-cyan) !important;
+        }
+
+        .has-vivid-green-cyan-border-color {
+            border-color: var(--wp--preset--color--vivid-green-cyan) !important;
+        }
+
+        .has-pale-cyan-blue-border-color {
+            border-color: var(--wp--preset--color--pale-cyan-blue) !important;
+        }
+
+        .has-vivid-cyan-blue-border-color {
+            border-color: var(--wp--preset--color--vivid-cyan-blue) !important;
+        }
+
+        .has-vivid-purple-border-color {
+            border-color: var(--wp--preset--color--vivid-purple) !important;
+        }
+
+        .has-vivid-cyan-blue-to-vivid-purple-gradient-background {
+            background: var(--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple) !important;
+        }
+
+        .has-light-green-cyan-to-vivid-green-cyan-gradient-background {
+            background: var(--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan) !important;
+        }
+
+        .has-luminous-vivid-amber-to-luminous-vivid-orange-gradient-background {
+            background: var(--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange) !important;
+        }
+
+        .has-luminous-vivid-orange-to-vivid-red-gradient-background {
+            background: var(--wp--preset--gradient--luminous-vivid-orange-to-vivid-red) !important;
+        }
+
+        .has-very-light-gray-to-cyan-bluish-gray-gradient-background {
+            background: var(--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray) !important;
+        }
+
+        .has-cool-to-warm-spectrum-gradient-background {
+            background: var(--wp--preset--gradient--cool-to-warm-spectrum) !important;
+        }
+
+        .has-blush-light-purple-gradient-background {
+            background: var(--wp--preset--gradient--blush-light-purple) !important;
+        }
+
+        .has-blush-bordeaux-gradient-background {
+            background: var(--wp--preset--gradient--blush-bordeaux) !important;
+        }
+
+        .has-luminous-dusk-gradient-background {
+            background: var(--wp--preset--gradient--luminous-dusk) !important;
+        }
+
+        .has-pale-ocean-gradient-background {
+            background: var(--wp--preset--gradient--pale-ocean) !important;
+        }
+
+        .has-electric-grass-gradient-background {
+            background: var(--wp--preset--gradient--electric-grass) !important;
+        }
+
+        .has-midnight-gradient-background {
+            background: var(--wp--preset--gradient--midnight) !important;
+        }
+
+        .has-small-font-size {
+            font-size: var(--wp--preset--font-size--small) !important;
+        }
+
+        .has-medium-font-size {
+            font-size: var(--wp--preset--font-size--medium) !important;
+        }
+
+        .has-large-font-size {
+            font-size: var(--wp--preset--font-size--large) !important;
+        }
+
+        .has-x-large-font-size {
+            font-size: var(--wp--preset--font-size--x-large) !important;
+        }
+
+        .wp-block-navigation a:where(:not(.wp-element-button)) {
+            color: inherit;
+        }
+
+        :where(.wp-block-columns.is-layout-flex) {
+            gap: 2em;
+        }
+
+        .wp-block-pullquote {
+            font-size: 1.5em;
+            line-height: 1.6;
+        }
+    </style>
+    <link rel='stylesheet' id='dashicons-css' href='https://www.merrylandinternational.net/newsite/wp-includes/css/dashicons.min.css?ver=6.2.7' type='text/css' media='all' />
+    <link rel='stylesheet' id='wcb-css-css' href='https://www.merrylandinternational.net/newsite/wp-content/plugins/custom-bulleted-lists/css/style.css?ver=6.2.7' type='text/css' media='all' />
+    <link rel='stylesheet' id='to-top-css' href='https://www.merrylandinternational.net/newsite/wp-content/plugins/to-top/public/css/to-top-public.css?ver=2.5.5' type='text/css' media='all' />
+    <link rel='stylesheet' id='skt_magazine-gfonts-arimo-css' href='//fonts.googleapis.com/css?family=Arimo%3A400%2C700&#038;ver=6.2.7' type='text/css' media='all' />
+    <link rel='stylesheet' id='skt_magazine-gfonts-roboto-css' href='//fonts.googleapis.com/css?family=Roboto%3A400%2C100%2C100italic%2C300%2C300italic%2C400italic%2C500%2C500italic%2C700%2C700italic%2C900&#038;ver=6.2.7' type='text/css' media='all' />
+    <link rel='stylesheet' id='skt_magazine-gfonts-body-css' href='//fonts.googleapis.com/css?family=Arimo&#038;subset=cyrillic%2Carabic%2Cbengali%2Ccyrillic%2Ccyrillic-ext%2Cdevanagari%2Cgreek%2Cgreek-ext%2Cgujarati%2Chebrew%2Clatin-ext%2Ctamil%2Ctelugu%2Cthai%2Cvietnamese%2Clatin&#038;ver=6.2.7' type='text/css' media='all' />
+    <link rel='stylesheet' id='skt_magazine-gfonts-logo-css' href='//fonts.googleapis.com/css?family=Roboto&#038;subset=cyrillic%2Carabic%2Cbengali%2Ccyrillic%2Ccyrillic-ext%2Cdevanagari%2Cgreek%2Cgreek-ext%2Cgujarati%2Chebrew%2Clatin-ext%2Ctamil%2Ctelugu%2Cthai%2Cvietnamese%2Clatin&#038;ver=6.2.7' type='text/css' media='all' />
+    <link rel='stylesheet' id='skt_magazine-gfonts-nav-css' href='//fonts.googleapis.com/css?family=Roboto&#038;subset=cyrillic%2Carabic%2Cbengali%2Ccyrillic%2Ccyrillic-ext%2Cdevanagari%2Cgreek%2Cgreek-ext%2Cgujarati%2Chebrew%2Clatin-ext%2Ctamil%2Ctelugu%2Cthai%2Cvietnamese%2Clatin&#038;ver=6.2.7' type='text/css' media='all' />
+    <link rel='stylesheet' id='skt_magazine-gfonts-h1-css' href='//fonts.googleapis.com/css?family=Roboto&#038;subset=cyrillic%2Carabic%2Cbengali%2Ccyrillic%2Ccyrillic-ext%2Cdevanagari%2Cgreek%2Cgreek-ext%2Cgujarati%2Chebrew%2Clatin-ext%2Ctamil%2Ctelugu%2Cthai%2Cvietnamese%2Clatin&#038;ver=6.2.7' type='text/css' media='all' />
+    <link rel='stylesheet' id='skt_magazine-gfonts-h2-css' href='//fonts.googleapis.com/css?family=Roboto&#038;subset=cyrillic%2Carabic%2Cbengali%2Ccyrillic%2Ccyrillic-ext%2Cdevanagari%2Cgreek%2Cgreek-ext%2Cgujarati%2Chebrew%2Clatin-ext%2Ctamil%2Ctelugu%2Cthai%2Cvietnamese%2Clatin&#038;ver=6.2.7' type='text/css' media='all' />
+    <link rel='stylesheet' id='skt_magazine-gfonts-h3-css' href='//fonts.googleapis.com/css?family=Roboto&#038;subset=cyrillic%2Carabic%2Cbengali%2Ccyrillic%2Ccyrillic-ext%2Cdevanagari%2Cgreek%2Cgreek-ext%2Cgujarati%2Chebrew%2Clatin-ext%2Ctamil%2Ctelugu%2Cthai%2Cvietnamese%2Clatin&#038;ver=6.2.7' type='text/css' media='all' />
+    <link rel='stylesheet' id='skt_magazine-gfonts-h4-css' href='//fonts.googleapis.com/css?family=Roboto&#038;subset=cyrillic%2Carabic%2Cbengali%2Ccyrillic%2Ccyrillic-ext%2Cdevanagari%2Cgreek%2Cgreek-ext%2Cgujarati%2Chebrew%2Clatin-ext%2Ctamil%2Ctelugu%2Cthai%2Cvietnamese%2Clatin&#038;ver=6.2.7' type='text/css' media='all' />
+    <link rel='stylesheet' id='skt_magazine-gfonts-h5-css' href='//fonts.googleapis.com/css?family=Roboto&#038;subset=cyrillic%2Carabic%2Cbengali%2Ccyrillic%2Ccyrillic-ext%2Cdevanagari%2Cgreek%2Cgreek-ext%2Cgujarati%2Chebrew%2Clatin-ext%2Ctamil%2Ctelugu%2Cthai%2Cvietnamese%2Clatin&#038;ver=6.2.7' type='text/css' media='all' />
+    <link rel='stylesheet' id='skt_magazine-gfonts-h6-css' href='//fonts.googleapis.com/css?family=Roboto&#038;subset=cyrillic%2Carabic%2Cbengali%2Ccyrillic%2Ccyrillic-ext%2Cdevanagari%2Cgreek%2Cgreek-ext%2Cgujarati%2Chebrew%2Clatin-ext%2Ctamil%2Ctelugu%2Cthai%2Cvietnamese%2Clatin&#038;ver=6.2.7' type='text/css' media='all' />
+    <link rel='stylesheet' id='skt_magazine-basic-style-css' href='https://www.merrylandinternational.net/newsite/wp-content/themes/skt-magazine-pro/style.css?ver=6.2.7' type='text/css' media='all' />
+    <link rel='stylesheet' id='skt_magazine-base-style-css' href='https://www.merrylandinternational.net/newsite/wp-content/themes/skt-magazine-pro/css/style_base.css?ver=6.2.7' type='text/css' media='all' />
+    <link rel='stylesheet' id='skt_magazine-editor-style-css' href='https://www.merrylandinternational.net/newsite/wp-content/themes/skt-magazine-pro/editor-style.css?ver=6.2.7' type='text/css' media='all' />
+    <link rel='stylesheet' id='skt_magazine-responsive-style-css' href='https://www.merrylandinternational.net/newsite/wp-content/themes/skt-magazine-pro/css/theme-responsive.css?ver=6.2.7' type='text/css' media='all' />
+    <link rel='stylesheet' id='skt_magazine-awesome-style-css' href='https://www.merrylandinternational.net/newsite/wp-content/themes/skt-magazine-pro/css/font-awesome.min.css?ver=6.2.7' type='text/css' media='all' />
+    <link rel='stylesheet' id='skt_magazine-owl-style-css' href='https://www.merrylandinternational.net/newsite/wp-content/themes/skt-magazine-pro/rotator/js/owl.carousel.css?ver=6.2.7' type='text/css' media='all' />
+    <link rel='stylesheet' id='skt_magazine-owljsxxdd-css' href='https://www.merrylandinternational.net/newsite/wp-content/themes/skt-magazine-pro/thumbnailslider/js/pgwslideshow.css?ver=6.2.7' type='text/css' media='all' />
+    <link rel='stylesheet' id='msl-main-css' href='https://www.merrylandinternational.net/newsite/wp-content/plugins/master-slider/public/assets/css/masterslider.main.css?ver=3.11.0' type='text/css' media='all' />
+    <link rel='stylesheet' id='msl-custom-css' href='https://www.merrylandinternational.net/newsite/wp-content/uploads/master-slider/custom.css?ver=10.7' type='text/css' media='all' />
+    <script type='text/javascript' src='https://www.merrylandinternational.net/newsite/wp-includes/js/jquery/jquery.min.js?ver=3.6.4' id='jquery-core-js'></script>
+    <script type='text/javascript' src='https://www.merrylandinternational.net/newsite/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.0' id='jquery-migrate-js'></script>
+    <script type='text/javascript' src='https://www.merrylandinternational.net/newsite/wp-content/plugins/flowpaper-lite-pdf-flipbook/assets/lity/lity.min.js' id='lity-js-js'></script>
+    <script type='text/javascript' id='to-top-js-extra'>
+        /* <![CDATA[ */
+        var to_top_options = {
+            "scroll_offset": "100",
+            "icon_opacity": "75",
+            "style": "image",
+            "icon_type": "dashicons-arrow-up-alt2",
+            "icon_color": "#ffffff",
+            "icon_bg_color": "#000000",
+            "icon_size": "32",
+            "border_radius": "5",
+            "image": "http:\/\/www.merrylandinternational.net\/newsite\/wp-content\/uploads\/2016\/12\/medium.png",
+            "image_width": "75",
+            "image_alt": "GO TO TOP",
+            "location": "bottom-right",
+            "margin_x": "20",
+            "margin_y": "20",
+            "show_on_admin": "0",
+            "enable_autohide": "1",
+            "autohide_time": "3",
+            "enable_hide_small_device": "0",
+            "small_device_max_width": "640",
+            "reset": "0"
+        };
+        /* ]]> */
+    </script>
+    <script async type='text/javascript' src='https://www.merrylandinternational.net/newsite/wp-content/plugins/to-top/public/js/to-top-public.js?ver=2.5.5' id='to-top-js'></script>
+    <script type='text/javascript' src='https://www.merrylandinternational.net/newsite/wp-content/themes/skt-magazine-pro/js/custom.js?ver=6.2.7' id='skt_magazine-customscripts-js'></script>
+    <script type='text/javascript' src='https://www.merrylandinternational.net/newsite/wp-content/themes/skt-magazine-pro/rotator/js/owl.carousel.js?ver=6.2.7' id='skt_magazine-owljs-js'></script>
+    <script type='text/javascript' src='https://www.merrylandinternational.net/newsite/wp-content/themes/skt-magazine-pro/thumbnailslider/js/pgwslideshow.js?ver=6.2.7' id='skt_magazine-owljsyy-js'></script>
+    <link rel="https://api.w.org/" href="https://www.merrylandinternational.net/newsite/wp-json/" />
+    <link rel="alternate" type="application/json" href="https://www.merrylandinternational.net/newsite/wp-json/wp/v2/posts/7209" />
+    <link rel="EditURI" type="application/rsd+xml" title="RSD" href="https://www.merrylandinternational.net/newsite/xmlrpc.php?rsd" />
+    <link rel="wlwmanifest" type="application/wlwmanifest+xml" href="https://www.merrylandinternational.net/newsite/wp-includes/wlwmanifest.xml" />
+    <meta name="generator" content="WordPress 6.2.7" />
+    <link rel="canonical" href="https://www.merrylandinternational.net/newsite/2025/01/13/clubs/" />
+    <link rel='shortlink' href='https://www.merrylandinternational.net/newsite/?p=7209' />
+    <link rel="alternate" type="application/json+oembed" href="https://www.merrylandinternational.net/newsite/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.merrylandinternational.net%2Fnewsite%2F2025%2F01%2F13%2Fclubs%2F" />
+    <link rel="alternate" type="text/xml+oembed" href="https://www.merrylandinternational.net/newsite/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.merrylandinternational.net%2Fnewsite%2F2025%2F01%2F13%2Fclubs%2F&#038;format=xml" />
+    <script>
+        var ms_grabbing_curosr = 'https://www.merrylandinternational.net/newsite/wp-content/plugins/master-slider/public/assets/css/common/grabbing.cur',
+            ms_grab_curosr = 'https://www.merrylandinternational.net/newsite/wp-content/plugins/master-slider/public/assets/css/common/grab.cur';
+    </script>
+    <meta name="generator" content="MasterSlider 3.11.0 - Responsive Touch Image Slider | avt.li/msf" />
+
+    <style>
+        body {
+            font-family: Arimo;
+            font-size: 14px;
+            color: #5a5b5b
+        }
+
+        .logo h1 {
+            font-family: Roboto;
+            color: #111111;
+            font-size: 40px
+        }
+
+        .logo h1 span {
+            color: #046dd6;
+        }
+
+        .logo .tagline {
+            color: #333333;
+        }
+
+        .sitenav ul {
+            font-family: 'Roboto', sans-serif;
+            font-size: 15px
+        }
+
+        .sitenav ul li a,
+        .sitenav ul li ul li a {
+            color: #ffffff;
+            border-color: #222222;
+        }
+
+        .sitenav ul li a:hover,
+        .sitenav ul li.current_page_item a {
+            background-color: #046dd6;
+            color: #ffffff;
+        }
+
+        .header {
+            background-color: #ffffff;
+            color: #333333
+        }
+
+        .top-left,
+        .topblack {
+            background-color: #131313;
+            color: #ffffff;
+        }
+
+        .top-right,
+        .topgry {
+            background-color: #e4e5e6;
+            color: #494949;
+        }
+
+        .menubar,
+        .sitenav ul li:hover>ul {
+            background-color: #131313
+        }
+
+        .shortingmenu ul li a {
+            color: #494949;
+            border-color: #f1f2f3
+        }
+
+        .shortingmenu ul li a:hover,
+        .shortingmenu ul li.current_page_item a {
+            background-color: #046dd6;
+            color: #ffffff
+        }
+
+        .search-form input[type='search'],
+        .search-form input[type='submit'] {
+            background-color: #242424;
+            color: #717171;
+        }
+
+        .cat-3-col h3 {
+            background-color: rgba(0, 0, 0, 0.6);
+            color: #ffffff;
+        }
+
+        .catbx1 {
+            background-color: #5a4182
+        }
+
+        .catbx2 {
+            background-color: #fda32f
+        }
+
+        .catbx3 {
+            background-color: #80bc00
+        }
+
+        #sidebar .widget,
+        .featuredPostbx,
+        .lists_cats,
+        #wrapperfirst .one_half {
+            background-color: #ffffff;
+            border-color: #e8e6e6;
+        }
+
+        .counter,
+        .sidecatposts {
+            border-color: #e8e6e6;
+        }
+
+        h1 a,
+        h2 a,
+        h3 a,
+        h4 a,
+        h5 a,
+        h6 a {
+            color: #464545;
+        }
+
+        h1 a:hover,
+        h2 a:hover,
+        h3 a:hover,
+        h4 a:hover,
+        h5 a:hover,
+        h6 a:hover {
+            color: #046dd6;
+        }
+
+        .counter a {
+            background-color: #888787;
+            color: #ffffff;
+        }
+
+        .counter a:hover {
+            background-color: #046dd6;
+            color: #ffffff;
+        }
+
+        a {
+            color: #046dd6;
+        }
+
+        a:hover {
+            color: #135495;
+        }
+
+        .copyright-wrapper a,
+        .column-4 ul li a,
+        .phone-no a {
+            color: #ffffff;
+        }
+
+        .copyright-wrapper a:hover,
+        .phone-no a:hover {
+            color: #046dd6;
+        }
+
+        .column-4 h4 {
+            font-size: 22px;
+            color: #ffffff
+        }
+
+        h2.section-title {
+            font-size: 24px;
+            color: #ffffff
+        }
+
+        .postlist h6 a:hover,
+        #owl-demo .CarouselThumb h6:hover,
+        #owl-demo .owl-controls .owl-dots .owl-dot.active span {
+            color: #046dd6;
+        }
+
+        .morebtn {
+            background-color: #fda32f;
+            color: #ffffff;
+        }
+
+        .morebtn:hover {
+            background-color: #046dd6;
+            color: #ffffff;
+        }
+
+        .logo img {
+            height: 150px;
+        }
+
+        #timeline .monthyear,
+        #timeline .tdata::after {
+            background-color: #eaeaea;
+        }
+
+        #timeline {
+            border-color: #eaeaea;
+        }
+
+        #recentpost-2-cols .column-2 {
+            border-color: #e8e6e6;
+        }
+
+        #classiclayout .layoutfull .thumboxfix,
+        #recentpost-2-cols .column-2 .thumbx,
+        #timeline .pstlist .thumbxxx,
+        .catThumb {
+            background-color: #dedede;
+        }
+
+        #thumbnailview .thumbview,
+        .gridlist,
+        .catleft-1,
+        .catwrapslider {
+            background-color: #000000;
+        }
+
+        .toggle a {
+            background-color: #3e3e3e;
+            color: #ffffff;
+        }
+
+        h3.widget-title {
+            color: #363636;
+            border-color: #edecec;
+        }
+
+        #footer-wrapper {
+            background-color: #131313;
+            border-color: #282828;
+            color: #8e8d8d;
+        }
+
+        #wrapperfourth,
+        .footer-col-4,
+        .column-4 ul li {
+            border-color: #282828;
+        }
+
+        .column-4 .social-icon a {
+            background-color: #000000;
+            color: #ffffff;
+        }
+
+        .column-4 .social-icon a:hover {
+            background-color: #046dd6;
+            color: #ffffff;
+        }
+
+        h5 {
+            border-color: #e8e6e6;
+        }
+
+        #commentform input#submit,
+        button,
+        html input[type="button"],
+        input[type="reset"],
+        input[type="submit"] {
+            background: #046dd6;
+        }
+
+        #commentform input#submit:hover,
+        button:hover,
+        html input[type="button"]:hover,
+        input[type="reset"]:hover,
+        input[type="submit"]:hover {
+            background: #131313;
+        }
+
+        .copyright-wrapper {
+            background-color: #000000;
+        }
+
+        .pagination ul li span,
+        .pagination ul li a {
+            background: #323232;
+        }
+
+        .pagination ul li .current,
+        .pagination ul li a:hover {
+            background: #fda32f;
+        }
+
+        h1 {
+            font-family: Roboto;
+            font-size: 30px;
+            color: #464545;
+        }
+
+        h2 {
+            font-family: Roboto;
+            font-size: 28px;
+            color: #464545;
+        }
+
+        h3 {
+            font-family: Roboto;
+            font-size: 26px;
+            color: #464545;
+        }
+
+        h4 {
+            font-family: Roboto;
+            font-size: 24px;
+            color: #464545;
+        }
+
+        h5 {
+            font-family: Roboto;
+            font-size: 18px;
+            color: #464545;
+        }
+
+        h6 {
+            font-family: Roboto;
+            font-size: 14px;
+            color: #464545;
+        }
+    </style>
+    <script>
+        jQuery(document).ready(function() {
+            jQuery("#header-bottom-shape").click(function() {
+                if (jQuery(".show_hide_header").is(":hidden")) {
+                    jQuery(".show_hide_header").slideDown("slow");
+                } else {
+                    jQuery(".show_hide_header").slideUp("slow");
+                }
+                jQuery(this).toggleClass('showDown');
+            });
+            jQuery("#site-nav li:last").addClass("noBottomBorder");
+            jQuery("#site-nav li:parent").find('ul.sub-menu').parent().addClass("haschild");
+        });
+    </script>
+    <script>
+        jQuery(document).ready(function() {
+            jQuery('.pgwSlideshow').pgwSlideshow({
+                transitionDuration: 500,
+                intervalduration: 3000,
+                autoSlide: true,
+            });
+        });
+        jQuery(document).ready(function() {
+            jQuery('.owl-carousel').owlCarousel({
+                loop: true,
+                autoplay: true,
+                smartSpeed: 250,
+                margin: 10,
+                nav: true,
+                responsive: {
+                    0: {
+                        items: 1
+                    },
+                    600: {
+                        items: 1
+                    },
+                    1000: {
+                        items: 1
+                    }
+                }
+            })
+        });
+        jQuery(document).ready(function() {
+            jQuery("#owl-demo").owlCarousel({
+                autoplay: true,
+                smartSpeed: 250,
+                loop: true,
+                items: 3,
+                nav: true,
+                responsive: {
+                    0: {
+                        items: 1
+                    },
+                    480: {
+                        items: 2
+                    },
+                    1000: {
+                        items: 3
+                    }
+                }
+            });
+        });
+    </script>
+    <style type="text/css">
+
+    </style>
+
+    <link rel="icon" href="https://www.merrylandinternational.net/newsite/wp-content/uploads/2016/12/cropped-medium-1-32x32.png" sizes="32x32" />
+    <link rel="icon" href="https://www.merrylandinternational.net/newsite/wp-content/uploads/2016/12/cropped-medium-1-192x192.png" sizes="192x192" />
+    <link rel="apple-touch-icon" href="https://www.merrylandinternational.net/newsite/wp-content/uploads/2016/12/cropped-medium-1-180x180.png" />
+    <meta name="msapplication-TileImage" content="https://www.merrylandinternational.net/newsite/wp-content/uploads/2016/12/cropped-medium-1-270x270.png" />
+    <style type="text/css" id="wp-custom-css">
+        /* Style for unordered and ordered lists spacing */
+        ul,
+        ol {
+            padding-left: 20px;
+            /* Indent the list */
+            margin-bottom: 1em;
+            /* Space between lists */
+        }
+
+        /* Style for nested lists */
+        ul ul,
+        ol ol {
+            padding-left: 20px;
+            /* Indent the nested list */
+            margin-bottom: 0.5em;
+            /* Space between nested lists */
+        }
+
+        /* Adjust line height for better readability */
+        ul li,
+        ol li {
+            line-height: 1.6;
+            /* Adjust line height */
+        }
+
+        /* Optional: Increase spacing between list items */
+        ul li+li,
+        ol li+li {
+            margin-top: 10px;
+        }
+
+        /* Style for different bullet and numbering types */
+        ul {
+            list-style-type: disc;
+            /* Default bullet type for unordered lists */
+        }
+
+        ol {
+            list-style-type: decimal;
+            /* Default numbering type for ordered lists */
+        }
+
+        ul ul {
+            list-style-type: circle;
+            /* Different bullet type for nested unordered lists */
+        }
+
+        ol ol {
+            list-style-type: lower-alpha;
+            /* Different numbering type for nested ordered lists */
+        }
+    </style>
+    <!-- To Top Custom CSS -->
+    <style type='text/css'>
+        #to_top_scrollup {
+            background-color: transparent;
+            color: transparent;
+            height: auto;
+            width: 65px;
+            width: 75px;
+            opacity: 0.75;
+        }
+    </style>
+</head>
+
+<body class="post-template-default single single-post postid-7209 single-format-standard _masterslider _ms_version_3.11.0">
+    <div id="top-header">
+        <div class="top-left"></div>
+        <div class="top-right"></div>
+        <div class="clear"></div>
+        <div class="top-container">
+            <div class="topblack">
+                <span><i class="fa fa-newspaper-o"></i>HEADLINES</span>
+            </div>
+            <div class="topgry">
+                <div class="newstickker ">
+                    <marquee>ADEK RECOGNISES MERRYLAND AS OUTSTANDING SCHOOL &gt;&gt;&gt; MERRYLAND BRANDED BY CAMBRIDGE AS ITS PILOT SCHOOL FOR OUTSTANDING PERFORMANCE EVERY YEAR IN THE MIDDLE EAST</marquee>
+                </div>
+                <div class="togglediv">
+                    <a class="TopMenu" href="#">Menu</a>
+                </div><!-- toggle -->
+                <div class="shortingmenu">
+                    <div class="menu-header-menu-container">
+                        <ul id="menu-header-menu" class="menu">
+                            <li id="menu-item-3539" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3539"><a href="https://www.merrylandinternational.net/newsite/calendar-2/">CALENDAR</a></li>
+                            <li id="menu-item-321" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-321"><a href="https://www.merrylandinternational.net/newsite/contactus/">CONTACT US</a></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="clear"></div>
+            </div>
+        </div>
+        <div class="clear"></div>
+    </div><!-- end .headertop -->
+    <div class="header">
+        <div class="head-banner">
+            <div class="container">
+                <div class="logo">
+                    <a href="https://www.merrylandinternational.net/newsite/">
+                        <h1>Merryland International School</h1>
+                        <span class="tagline">Abu Dhabi, United Arab Emirates</span>
+                    </a>
+                </div><!-- logo -->
+                <aside class="headerright widget_text">
+                    <div class="textwidget">
+                        <p align="center">
+                            <a href="http://www.merrylandinternational.net/newsite/">
+                                <img src="http://www.merrylandinternational.net/newsite/images/header-addcopy.jpg"></a>
+                        </p>
+                    </div>
+                </aside>
+                <div class="clear"></div>
+            </div><!-- .container-->
+        </div>
+        <div class="menubar">
+            <div class="container">
+                <div class="toggle">
+                    <a class="toggleMenu" href="#">Menu</a>
+                </div><!-- toggle -->
+                <div class="sitenav">
+                    <div class="menu-mis-page-menu-container">
+                        <ul id="menu-mis-page-menu" class="menu">
+                            <li id="menu-item-22" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-home menu-item-22"><a href="http://www.merrylandinternational.net/newsite">HOME</a></li>
+                            <li id="menu-item-379" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-379"><a>ABOUT US</a>
+                                <ul class="sub-menu">
+                                    <li id="menu-item-466" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-466"><a href="https://www.merrylandinternational.net/newsite/our-history/">THE HISTORY</a></li>
+                                    <li id="menu-item-4437" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-4437"><a href="https://www.merrylandinternational.net/newsite/mis-motto-vision-and-mission/">VISION AND MISSION</a></li>
+                                    <li id="menu-item-63" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-63"><a href="http://www.merrylandinternational.net/newsite/founder/">FOUNDER</a></li>
+                                    <li id="menu-item-728" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-728"><a href="https://www.merrylandinternational.net/newsite/message-from-the-chairman/">CHAIRMAN</a></li>
+                                    <li id="menu-item-380" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-380"><a href="https://www.merrylandinternational.net/newsite/category/accreditation/">ACCREDITATION</a></li>
+                                    <li id="menu-item-727" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-727"><a href="https://www.merrylandinternational.net/newsite/curriculum/">CURRICULUM</a></li>
+                                    <li id="menu-item-327" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-327"><a href="https://www.merrylandinternational.net/newsite/contactus/">CONTACT US</a></li>
+                                </ul>
+                            </li>
+                            <li id="menu-item-7694" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-7694"><a>ADMISSIONS</a>
+                                <ul class="sub-menu">
+                                    <li id="menu-item-677" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-677"><a href="https://www.merrylandinternational.net/newsite/admissions/">STEPS TO ADMISSION</a></li>
+                                    <li id="menu-item-5524" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-5524"><a href="http://merryland.serveftp.net:8100/onlineadmission/MerryLand_Enquiry.aspx">REGISTER ONLINE 2025-26</a></li>
+                                    <li id="menu-item-4186" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-4186"><a href="http://merryland.serveftp.net:8100/OrisonRegistration/StudentLogin">ADMISSION FORM</a></li>
+                                    <li id="menu-item-7695" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-7695"><a href="https://www.merrylandinternational.net/newsite/schoolfee/">FEES</a></li>
+                                </ul>
+                            </li>
+                            <li id="menu-item-1389" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-1389"><a>IMPORTANT INFORMATION</a>
+                                <ul class="sub-menu">
+                                    <li id="menu-item-7631" class="menu-item menu-item-type-post_type menu-item-object-post menu-item-7631"><a href="https://www.merrylandinternational.net/newsite/2025/08/06/the-parent-handbook-compass/">The Parent Handbook (COMPASS)</a></li>
+                                    <li id="menu-item-1385" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1385"><a href="https://www.merrylandinternational.net/newsite/school-uniform/">UNIFORM</a></li>
+                                    <li id="menu-item-1386" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1386"><a href="https://www.merrylandinternational.net/newsite/transportation/">TRANSPORTATION</a></li>
+                                    <li id="menu-item-1387" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1387"><a href="https://www.merrylandinternational.net/newsite/schoolfee/">FEES</a></li>
+                                    <li id="menu-item-1388" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1388"><a href="https://www.merrylandinternational.net/newsite/contactus/">CONTACT US</a></li>
+                                </ul>
+                            </li>
+                            <li id="menu-item-68" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-68"><a href="http://www.merrylandinternational.net/newsite/category/awards/">AWARDS</a></li>
+                            <li id="menu-item-290" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-290"><a href="https://www.merrylandinternational.net/newsite/category/news/">NEWS</a></li>
+                            <li id="menu-item-1568" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1568"><a href="https://www.merrylandinternational.net/newsite/join/">WORK WITH US</a></li>
+                        </ul>
+                    </div>
+                </div><!-- sitenav -->
+                <div class="searchbox">
+                    <form role="search" method="get" class="search-form" action="https://www.merrylandinternational.net/newsite/">
+                        <label>
+                            <input type="search" class="search-field" placeholder="Search..." value="" name="s">
+                        </label>
+                        <input type="submit" class="search-submit" value="">
+                    </form>
+                </div>
+                <div class="clear"></div>
+            </div>
+        </div>
+        <!--end.menubar-->
+        <div class="innerbanner">
+            <img src="http://www.merrylandinternational.net/newsite/wp-content/uploads/2017/01/banner.jpg" alt="">
+        </div>
+
+    </div>
+    <!--end .header -->
+
+    <div class="container pagecontent">
+        <div id="sitemain" class="site-main FloatLeft">
+            <div class="contentarea">
+
+                <article id="post-7209" class="single-post post-7209 post type-post status-publish format-standard has-post-thumbnail hentry category-clubs">
+
+                    <header class="entry-header">
+                        <h1 class="entry-title">Clubs</h1>
+                    </header><!-- .entry-header -->
+
+                    <div class="entry-content">
+                        <div class="postmeta">
+                            <div class="post-date">13th January 2025</div><!-- post-date -->
+                            <div class="post-comment"> | <a href="https://www.merrylandinternational.net/newsite/2025/01/13/clubs/#respond">No Comments</a></div>
+                            <div class="clear"></div>
+                        </div><!-- postmeta -->
+                        <div class="post-thumb"><img width="640" height="300" src="https://www.merrylandinternational.net/newsite/wp-content/uploads/2025/03/CLUBS-1.jpg" class="alignleft wp-post-image" alt="" decoding="async" srcset="https://www.merrylandinternational.net/newsite/wp-content/uploads/2025/03/CLUBS-1.jpg 640w, https://www.merrylandinternational.net/newsite/wp-content/uploads/2025/03/CLUBS-1-300x141.jpg 300w" sizes="(max-width: 640px) 100vw, 640px" /></div>
+                        <div class="su-spacer" style="height:40px"></div>
+                        <p>At Merryland International School, learning goes beyond the walls of the classroom. We believe in fostering holistic development by encouraging students to explore their interests, discover hidden talents, and broaden their horizons. Our vibrant selection of clubs is thoughtfully designed to offer something for everyone—whether it’s academic enrichment, artistic expression, athletic pursuits, or community service.</p>
+                        <p>These clubs serve as dynamic platforms where students can grow, learn, and connect with peers who share their passions. They provide a unique space for collaboration, creativity, and skill-building, empowering students to develop a sense of belonging while preparing them for the challenges of the future.</p>
+                        <p>We invite you to explore the multitude of opportunities awaiting our students! Below, you’ll find a comprehensive list of the diverse clubs we offer, each tailored to inspire, challenge, and nurture individual interests.</p>
+                        <p>&nbsp;</p>
+                        <p>&nbsp;</p>
+                        <p>&nbsp;</p>
+                        <table style="border-collapse: collapse; width: 100%;" border="0">
+                            <tbody>
+                                <tr>
+                                    <td style="width: 33.3333%; text-align: center;"><a href="http://www.merrylandinternational.net/newsite/wp-content/uploads/2025/01/Pi-Club-1.jpg"><img decoding="async" loading="lazy" class="aligncenter size-full wp-image-7306" src="http://www.merrylandinternational.net/newsite/wp-content/uploads/2025/01/Pi-Club-Logo.jpg" alt="" width="640" height="360" srcset="https://www.merrylandinternational.net/newsite/wp-content/uploads/2025/01/Pi-Club-Logo.jpg 640w, https://www.merrylandinternational.net/newsite/wp-content/uploads/2025/01/Pi-Club-Logo-300x169.jpg 300w" sizes="(max-width: 640px) 100vw, 640px" /></a></td>
+                                    <td style="width: 33.3333%; text-align: center;"><a href="http://www.merrylandinternational.net/newsite/wp-content/uploads/2025/01/MACE-1.jpg"><img decoding="async" loading="lazy" class="aligncenter size-full wp-image-7300" src="http://www.merrylandinternational.net/newsite/wp-content/uploads/2025/01/MACE-Logo.jpg" alt="" width="640" height="360" srcset="https://www.merrylandinternational.net/newsite/wp-content/uploads/2025/01/MACE-Logo.jpg 640w, https://www.merrylandinternational.net/newsite/wp-content/uploads/2025/01/MACE-Logo-300x169.jpg 300w" sizes="(max-width: 640px) 100vw, 640px" /></a></td>
+                                    <td style="width: 33.3333%; text-align: center;"><a href="http://www.merrylandinternational.net/newsite/wp-content/uploads/2025/01/VECTOR-2.jpg"><img decoding="async" loading="lazy" class="aligncenter size-full wp-image-7309" src="http://www.merrylandinternational.net/newsite/wp-content/uploads/2025/01/Vector-Logo.jpg" alt="" width="640" height="360" srcset="https://www.merrylandinternational.net/newsite/wp-content/uploads/2025/01/Vector-Logo.jpg 640w, https://www.merrylandinternational.net/newsite/wp-content/uploads/2025/01/Vector-Logo-300x169.jpg 300w" sizes="(max-width: 640px) 100vw, 640px" /></a></td>
+                                </tr>
+                                <tr>
+                                    <td style="width: 33.3333%; text-align: center;"><a href="http://www.merrylandinternational.net/newsite/wp-content/uploads/2025/01/DRAMA-Club-1.jpg"><img decoding="async" loading="lazy" class="aligncenter size-full wp-image-7303" src="http://www.merrylandinternational.net/newsite/wp-content/uploads/2025/01/Merry-Marquee-Logo.jpg" alt="" width="640" height="360" srcset="https://www.merrylandinternational.net/newsite/wp-content/uploads/2025/01/Merry-Marquee-Logo.jpg 640w, https://www.merrylandinternational.net/newsite/wp-content/uploads/2025/01/Merry-Marquee-Logo-300x169.jpg 300w" sizes="(max-width: 640px) 100vw, 640px" /></a></td>
+                                    <td style="width: 33.3333%; text-align: center;"><a href="http://www.merrylandinternational.net/newsite/wp-content/uploads/2025/01/Eco-Club-1.jpg"><img decoding="async" loading="lazy" class="aligncenter size-full wp-image-7298" src="http://www.merrylandinternational.net/newsite/wp-content/uploads/2025/01/Eco-Club-Logo.jpg" alt="" width="640" height="360" srcset="https://www.merrylandinternational.net/newsite/wp-content/uploads/2025/01/Eco-Club-Logo.jpg 640w, https://www.merrylandinternational.net/newsite/wp-content/uploads/2025/01/Eco-Club-Logo-300x169.jpg 300w" sizes="(max-width: 640px) 100vw, 640px" /></a></td>
+                                    <td style="width: 33.3333%; text-align: center;"><a href="http://www.merrylandinternational.net/newsite/wp-content/uploads/2025/01/MISMUN-1.jpg"><img decoding="async" loading="lazy" class="aligncenter size-full wp-image-7304" src="http://www.merrylandinternational.net/newsite/wp-content/uploads/2025/01/MISMUN-Logo.jpg" alt="" width="640" height="360" srcset="https://www.merrylandinternational.net/newsite/wp-content/uploads/2025/01/MISMUN-Logo.jpg 640w, https://www.merrylandinternational.net/newsite/wp-content/uploads/2025/01/MISMUN-Logo-300x169.jpg 300w" sizes="(max-width: 640px) 100vw, 640px" /></a></td>
+                                </tr>
+                                <tr>
+                                    <td style="width: 33.3333%; text-align: center;"><a href="http://www.merrylandinternational.net/newsite/wp-content/uploads/2025/01/Debate-club.png"><img decoding="async" loading="lazy" class="aligncenter size-full wp-image-7297" src="http://www.merrylandinternational.net/newsite/wp-content/uploads/2025/01/Debate-Club-Logo-1.jpg" alt="" width="640" height="360" srcset="https://www.merrylandinternational.net/newsite/wp-content/uploads/2025/01/Debate-Club-Logo-1.jpg 640w, https://www.merrylandinternational.net/newsite/wp-content/uploads/2025/01/Debate-Club-Logo-1-300x169.jpg 300w" sizes="(max-width: 640px) 100vw, 640px" /></a></td>
+                                    <td style="width: 33.3333%; text-align: center;"><a href="http://www.merrylandinternational.net/newsite/wp-content/uploads/2025/01/Medics.png"><img decoding="async" loading="lazy" class="aligncenter size-full wp-image-7301" src="http://www.merrylandinternational.net/newsite/wp-content/uploads/2025/01/Medics-Logo.jpg" alt="" width="640" height="360" srcset="https://www.merrylandinternational.net/newsite/wp-content/uploads/2025/01/Medics-Logo.jpg 640w, https://www.merrylandinternational.net/newsite/wp-content/uploads/2025/01/Medics-Logo-300x169.jpg 300w" sizes="(max-width: 640px) 100vw, 640px" /></a></td>
+                                    <td style="width: 33.3333%; text-align: center;"><a href="http://www.merrylandinternational.net/newsite/wp-content/uploads/2025/01/Mentor-Sphere.png"><img decoding="async" loading="lazy" class="aligncenter size-full wp-image-7302" src="http://www.merrylandinternational.net/newsite/wp-content/uploads/2025/01/Mentor-Sphere-Logo-1.jpg" alt="" width="640" height="360" srcset="https://www.merrylandinternational.net/newsite/wp-content/uploads/2025/01/Mentor-Sphere-Logo-1.jpg 640w, https://www.merrylandinternational.net/newsite/wp-content/uploads/2025/01/Mentor-Sphere-Logo-1-300x169.jpg 300w" sizes="(max-width: 640px) 100vw, 640px" /></a></td>
+                                </tr>
+                                <tr>
+                                    <td style="width: 33.3333%; text-align: center;"><a href="http://www.merrylandinternational.net/newsite/wp-content/uploads/2025/01/Book-Club.png"><img decoding="async" loading="lazy" class="aligncenter size-full wp-image-7296" src="http://www.merrylandinternational.net/newsite/wp-content/uploads/2025/01/Bound-Booked-Logo.jpg" alt="" width="640" height="360" srcset="https://www.merrylandinternational.net/newsite/wp-content/uploads/2025/01/Bound-Booked-Logo.jpg 640w, https://www.merrylandinternational.net/newsite/wp-content/uploads/2025/01/Bound-Booked-Logo-300x169.jpg 300w" sizes="(max-width: 640px) 100vw, 640px" /></a></td>
+                                    <td style="width: 33.3333%;"><a href="http://www.merrylandinternational.net/newsite/wp-content/uploads/2025/01/Flicker-Studio.jpg"><img decoding="async" loading="lazy" class="aligncenter size-full wp-image-7299" src="http://www.merrylandinternational.net/newsite/wp-content/uploads/2025/01/Flicker-Logo.jpg" alt="" width="640" height="360" srcset="https://www.merrylandinternational.net/newsite/wp-content/uploads/2025/01/Flicker-Logo.jpg 640w, https://www.merrylandinternational.net/newsite/wp-content/uploads/2025/01/Flicker-Logo-300x169.jpg 300w" sizes="(max-width: 640px) 100vw, 640px" /></a></td>
+                                    <td style="width: 33.3333%; text-align: center;"><a href="http://www.merrylandinternational.net/newsite/wp-content/uploads/2025/01/MIYEC.jpg"><img decoding="async" loading="lazy" class="aligncenter size-full wp-image-7305" src="http://www.merrylandinternational.net/newsite/wp-content/uploads/2025/01/MIYEC-Logo.jpg" alt="" width="640" height="360" srcset="https://www.merrylandinternational.net/newsite/wp-content/uploads/2025/01/MIYEC-Logo.jpg 640w, https://www.merrylandinternational.net/newsite/wp-content/uploads/2025/01/MIYEC-Logo-300x169.jpg 300w" sizes="(max-width: 640px) 100vw, 640px" /></a></td>
+                                </tr>
+                                <tr>
+                                    <td style="width: 33.3333%; text-align: center;"><a href="http://www.merrylandinternational.net/newsite/wp-content/uploads/2025/01/Poetry-Society.jpg"><img decoding="async" loading="lazy" class="aligncenter size-full wp-image-7307" style="text-align: start;" src="http://www.merrylandinternational.net/newsite/wp-content/uploads/2025/01/Poetry-Society-Logo.jpg" alt="" width="640" height="360" srcset="https://www.merrylandinternational.net/newsite/wp-content/uploads/2025/01/Poetry-Society-Logo.jpg 640w, https://www.merrylandinternational.net/newsite/wp-content/uploads/2025/01/Poetry-Society-Logo-300x169.jpg 300w" sizes="(max-width: 640px) 100vw, 640px" /></a></td>
+                                    <td style="width: 33.3333%;"><a href="http://www.merrylandinternational.net/newsite/wp-content/uploads/2025/01/Robotics-club.jpg"><img decoding="async" loading="lazy" class="aligncenter size-full wp-image-7308" src="http://www.merrylandinternational.net/newsite/wp-content/uploads/2025/01/Robotics-Logo.jpg" alt="" width="640" height="360" srcset="https://www.merrylandinternational.net/newsite/wp-content/uploads/2025/01/Robotics-Logo.jpg 640w, https://www.merrylandinternational.net/newsite/wp-content/uploads/2025/01/Robotics-Logo-300x169.jpg 300w" sizes="(max-width: 640px) 100vw, 640px" /></a></td>
+                                    <td style="width: 33.3333%; text-align: center;"></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                        <p>&nbsp;</p>
+                        <p>&nbsp;</p>
+                        <p>&nbsp;</p>
+                        <p>CLUBS</p>
+                        <div class="postmeta">
+                            <div class="post-categories"><a href="https://www.merrylandinternational.net/newsite/category/clubs/" title="View all posts in CLUBS/ ACTIVITIES">CLUBS/ ACTIVITIES</a></div>
+                            <div class="post-tags"></div>
+                            <div class="clear"></div>
+                        </div><!-- postmeta -->
+                    </div><!-- .entry-content -->
+
+                    <footer class="entry-meta">
+                    </footer><!-- .entry-meta -->
+
+                </article>
+                <nav role="navigation" id="nav-below" class="post-navigation">
+                    <h3 class="screen-reader-text">Post navigation</h3>
+                    <div class="nav-previous"><a href="https://www.merrylandinternational.net/newsite/2024/12/31/gratitude-and-grace-in-every-journey/" rel="prev"><span class="meta-nav">&larr;</span> Gratitude and Grace in Every Journey</a></div>
+                    <div class="nav-next"><a href="https://www.merrylandinternational.net/newsite/2025/01/14/merryland-international-school-wins-the-zayed-sustainability-prize-2025-in-the-global-schools-category/" rel="next">Merryland International School Wins the Zayed Sustainability Prize 2025 in the Global Schools Category <span class="meta-nav">&rarr;</span></a></div>
+                    <div class="clear"></div>
+                </nav><!-- #nav-below -->
+            </div>
+        </div>
+
+
+
+
+
+        <div id="sidebar" class="sidebar-right">
+
+            <aside id="recent-posts-5" class="widget widget_recent_entries">
+                <h3 class="widget-title">Updates from MIS</h3>
+                <ul>
+                    <li>
+                        <a href="https://www.merrylandinternational.net/newsite/2025/09/19/invitation-to-join-mis-flicker-studios-2025-2026/">Invitation to join MIS Flicker Studios 2025–2026</a>
+                    </li>
+                    <li>
+                        <a href="https://www.merrylandinternational.net/newsite/2025/09/17/tedx-mis-youth/">TEDX MIS Youth</a>
+                    </li>
+                    <li>
+                        <a href="https://www.merrylandinternational.net/newsite/2025/09/17/mace-club-registration-2025/">MACE Club Registration 2025</a>
+                    </li>
+                    <li>
+                        <a href="https://www.merrylandinternational.net/newsite/2025/09/09/mis-media-club-outsourcing-team-applications/">MIS Media Club: Outsourcing Team Applications</a>
+                    </li>
+                    <li>
+                        <a href="https://www.merrylandinternational.net/newsite/2025/09/09/become-a-pi-club-leader/">Become a Pi Club Leader</a>
+                    </li>
+                    <li>
+                        <a href="https://www.merrylandinternational.net/newsite/2025/09/04/classroom-values/">Classroom Values</a>
+                    </li>
+                    <li>
+                        <a href="https://www.merrylandinternational.net/newsite/2025/09/04/celebrating-the-birth-of-prophet-mohammed-pbuh-2025/">Celebrating the Birth of Prophet Mohammed (PBUH) – 2025</a>
+                    </li>
+                    <li>
+                        <a href="https://www.merrylandinternational.net/newsite/2025/09/03/debate-club-application-2025-2026/">Debate Club Application 2025-2026</a>
+                    </li>
+                    <li>
+                        <a href="https://www.merrylandinternational.net/newsite/2025/08/29/before-you-eat-the-rainbow-wash-it-right/">Before You Eat the Rainbow, Wash It Right</a>
+                    </li>
+                    <li>
+                        <a href="https://www.merrylandinternational.net/newsite/2025/08/29/student-council-application-2025-2026/">Student Council Application 2025-2026</a>
+                    </li>
+                    <li>
+                        <a href="https://www.merrylandinternational.net/newsite/2025/08/28/important-reminder-mobile-phones-and-social-media/">Important Reminder- Mobile Phones and Social Media</a>
+                    </li>
+                    <li>
+                        <a href="https://www.merrylandinternational.net/newsite/2025/08/25/traffic-alert-to-parents-and-staff/">Traffic alert to parents and staff</a>
+                    </li>
+                    <li>
+                        <a href="https://www.merrylandinternational.net/newsite/2025/08/21/pack-like-a-pro-healthy-lunches-made-simple/">Pack Like a Pro: Healthy Lunches Made Simple</a>
+                    </li>
+                </ul>
+
+            </aside>
+        </div><!-- sidebar -->
+
+        <div class="clear"></div>
+    </div>
+
+    <div id="footer-wrapper">
+        <div class="footer">
+            <div class="column-4 widget-column-1">
+                <h4><a class="rsswidget rss-widget-feed" href="http://feeds.bbci.co.uk/news/world/rss.xml"><img class="rss-widget-icon" style="border:0" width="14" height="14" src="https://www.merrylandinternational.net/newsite/wp-includes/images/rss.png" alt="RSS" loading="lazy" /></a> <a class="rsswidget rss-widget-title" href="https://www.bbc.co.uk/news/world">BBC NEWS RSS FEED</a></h4>
+                <div class="footer-col-4">
+                    <ul>
+                        <li><a class='rsswidget' href='https://www.bbc.com/news/articles/cm2zk4l8g26o?at_medium=RSS&#038;at_campaign=rss'>Trump adds $100,000 fee for skilled worker visa applicants</a></li>
+                        <li><a class='rsswidget' href='https://www.bbc.com/news/articles/cly6ve2dg66o?at_medium=RSS&#038;at_campaign=rss'>Son of British couple held by Taliban &#039;ecstatic&#039; as they return to UK</a></li>
+                        <li><a class='rsswidget' href='https://www.bbc.com/news/articles/czrp6p5mj3zo?at_medium=RSS&#038;at_campaign=rss'>Estonia seeks Nato consultation after Russian jets violate airspace</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="column-4 widget-column-2">
+                <h4>LOCATION</h4>
+                <div class="footer-col-4">
+                    <div class="textwidget">
+                        <p><iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3634.9993590419!2d54.53337531519643!3d24.34651498429891!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3e5e475afd79ba81%3A0x2e873f9581894ef!2sMERRYLAND+INTERNATIONAL+SCHOOL!5e0!3m2!1sen!2sae!4v1483178353252" frameborder="0" style="border:0" allowfullscreen></iframe></p>
+                    </div>
+                </div>
+            </div>
+            <div class="column-4 widget-column-3">
+                <h4>ADDRESS</h4>
+                <div class="footer-col-4">
+                    <div class="textwidget">
+                        <table border="0" cellspacing="5" cellpadding="0">
+                            <tbody>
+                                <tr>
+                                    <td>PB 73340,</td>
+                                </tr>
+                                <tr>
+                                    <td>Plot 13, ME-9,</td>
+                                </tr>
+                                <tr>
+                                    <td>MBZ City, Mussaffah,</td>
+                                </tr>
+                                <tr>
+                                    <td>Abu Dhabi,</td>
+                                </tr>
+                                <tr>
+                                    <td>United Arab Emirates.</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+            <div class="column-4 widget-column-4">
+                <h4>GET IN TOUCH</h4>
+                <div class="footer-col-4">
+                    <div class="textwidget">
+                        <table border="0" cellspacing="1" cellpadding="0" width="0">
+                            <tbody>
+                                <tr>
+                                    <td colspan="2" style="width: 216.208px;">
+                                        <p>Phone:&nbsp;+971 2 5519626</p>
+                                        <p>Email:&nbsp;<a href="mailto:contact@merryland.org">contact@merryland.org</a></p>
+                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
+                        <p>&nbsp;</p>
+                        <table border="0" cellspacing="1" cellpadding="0" width="0">
+                            <tbody>
+                                <tr>
+                                    <td style="width: 329.812px;">We are available on</td>
+                                </tr>
+                                <tr>
+                                    <td style="width: 329.812px;">
+                                        <blockquote>
+                                            <p><a href="http://www.merryland.org">www.merryland.org</a></p>
+                                        </blockquote>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td style="width: 329.812px;">
+                                        <blockquote>
+                                            <p><a href="http://www.merrylandinternational.net"> www.merrylandinternational.net</a></p>
+                                        </blockquote>
+                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+            <div class="clear"></div>
+        </div>
+        <div class="copyright-wrapper">
+            <div class="container">
+                <div class="copyright-txt">&copy; 2025-26 <a href="#" target="_blank"> Merryland International School</a>. All Rights Reserved. </div>
+                <div class="design-by"></div>
+            </div>
+            <div class="clear"></div>
+        </div>
+    </div>
+    <span id="to_top_scrollup"><img alt="GO TO TOP" src="//www.merrylandinternational.net/newsite/wp-content/uploads/2016/12/medium.png" /></span>
+    <link rel='stylesheet' id='su-shortcodes-css' href='https://www.merrylandinternational.net/newsite/wp-content/plugins/shortcodes-ultimate/includes/css/shortcodes.css?ver=7.4.5' type='text/css' media='all' />
+    <script type='text/javascript' src='https://www.merrylandinternational.net/newsite/wp-content/plugins/master-slider/public/assets/js/jquery.easing.min.js?ver=3.11.0' id='jquery-easing-js'></script>
+    <script type='text/javascript' src='https://www.merrylandinternational.net/newsite/wp-content/plugins/master-slider/public/assets/js/masterslider.min.js?ver=3.11.0' id='masterslider-core-js'></script>
+</body>
+
+</html>
